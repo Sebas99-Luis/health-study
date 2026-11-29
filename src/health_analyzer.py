@@ -16,6 +16,9 @@ class HealthAnalyzer:
     """
 
     def __init__(self, df: pd.DataFrame):
+        """
+        Spara datasetet som används i klassens analyser.
+        """
         self.df = df
 
     def summary_statistics(self) -> pd.DataFrame:
